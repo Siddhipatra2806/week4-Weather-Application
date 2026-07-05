@@ -1,0 +1,8 @@
+# Ignore configuration files with API keys
+js/config.js
+
+# Ignore environment files (just in case you ever use one)
+.env
+
+# Ignore system files (good practice)
+.DS_Store
